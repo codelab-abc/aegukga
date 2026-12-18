@@ -7,12 +7,11 @@ public class Sing {
         // 1절 출력부
 
      
-
         System.out.println("마르고 닳도록");
 
+
         // 후렴구 출력부
-  System.out.println("하느님이 보우하사");
-        System.out.println("~" +
-                "우리나라 만세");
+         System.out.println("무궁화삼천리");
+ System.out.println("대한사람 대한으로 길이 보전하세");
     }
 }~
