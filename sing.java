@@ -8,6 +8,6 @@ public class Sing {
 
         // 후렴구 출력부
         System.out.println("~" +
-                "대한사람 대한으로 길이 보전하세");
+                "우리나라 만세");
     }
 }~
